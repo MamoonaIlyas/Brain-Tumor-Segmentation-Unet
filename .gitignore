@@ -1,0 +1,13 @@
+# Virtual Environment
+.venv/
+venv/
+
+# Python compiled files
+__pycache__/
+*.pyc
+
+# Report/Output files
+reports/
+
+# System files
+.DS_Store
